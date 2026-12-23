@@ -1,0 +1,40 @@
+name: Publish Instagram Schedule
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Publish due Instagram posts
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python publish_ig.py
+
+      - name: Commit updated state.json
+        run: |
+          if ! git diff --quiet state.json; then
+            git config user.name "bsb-ig-bot"
+            git config user.email "bot@users.noreply.github.com"
+            git add state.json
+            git commit -m "chore: update published IG state"
+            git push
+          fi
