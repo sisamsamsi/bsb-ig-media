@@ -2,7 +2,9 @@ name: Publish Instagram Schedule
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    # 12:00 WIB (05:00 UTC) dan 18:00 WIB (11:00 UTC) + backup +30 menit (hemat agar tidak di-drop GitHub).
+    - cron: "0 5,11 * * *"
+    - cron: "30 5,11 * * *"
   workflow_dispatch:
 
 permissions:
