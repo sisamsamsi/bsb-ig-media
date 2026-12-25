@@ -59,22 +59,47 @@ def wait_container(creation_id: str, token: str, max_wait: int) -> None:
 
 def publish_item(item: dict, ig_user_id: str, token: str, raw_base: str) -> dict:
     media_type = item["media_type"]
-    url = f"{raw_base}/{item['file']}"
-    payload = {"caption": item["caption"], "access_token": token}
-    if media_type == "IMAGE":
-        payload["image_url"] = url
-        max_wait = 45
-    elif media_type == "REELS":
-        payload["media_type"] = "REELS"
-        payload["video_url"] = url
-        payload["share_to_feed"] = "true"
-        max_wait = 240
+    if media_type == "CAROUSEL":
+        child_ids = []
+        for f in item["files"]:
+            child_url = f"{raw_base}/{f}"
+            created_child = api_post(
+                f"{ig_user_id}/media",
+                {"image_url": child_url, "is_carousel_item": "true", "access_token": token},
+            )
+            cid = created_child["id"]
+            print(f"  carousel_item={cid} url={child_url}")
+            wait_container(cid, token, 45)
+            child_ids.append(cid)
+        created = api_post(
+            f"{ig_user_id}/media",
+            {
+                "media_type": "CAROUSEL",
+                "children": ",".join(child_ids),
+                "caption": item["caption"],
+                "access_token": token,
+            },
+        )
+        creation_id = created["id"]
+        print(f"  container={creation_id} type=CAROUSEL slides={len(child_ids)}")
+        max_wait = 60
     else:
-        raise ValueError(f"media_type tidak didukung: {media_type}")
+        url = f"{raw_base}/{item['file']}"
+        payload = {"caption": item["caption"], "access_token": token}
+        if media_type == "IMAGE":
+            payload["image_url"] = url
+            max_wait = 45
+        elif media_type == "REELS":
+            payload["media_type"] = "REELS"
+            payload["video_url"] = url
+            payload["share_to_feed"] = "true"
+            max_wait = 240
+        else:
+            raise ValueError(f"media_type tidak didukung: {media_type}")
 
-    created = api_post(f"{ig_user_id}/media", payload)
-    creation_id = created["id"]
-    print(f"  container={creation_id} type={media_type} url={url}")
+        created = api_post(f"{ig_user_id}/media", payload)
+        creation_id = created["id"]
+        print(f"  container={creation_id} type={media_type} url={url}")
 
     wait_container(creation_id, token, max_wait)
     published = api_post(
@@ -126,9 +151,16 @@ def main():
     if dry_run:
         for it in items:
             st = "DONE" if it["id"] in state else ("DUE" if parse_utc(it["publish_at_utc"]) <= now else "WAIT")
-            path = ROOT / it["file"]
-            assert path.exists(), f"Missing file: {path}"
-            print(f"  [{st}] {it['publish_at_utc']} | {it['media_type']:<5} | {it['id']} -> {it['file']}")
+            if it["media_type"] == "CAROUSEL":
+                for f in it["files"]:
+                    path = ROOT / f
+                    assert path.exists(), f"Missing file: {path}"
+                label = f"{len(it['files'])} slides ({it['files'][0]}..)"
+            else:
+                path = ROOT / it["file"]
+                assert path.exists(), f"Missing file: {path}"
+                label = it["file"]
+            print(f"  [{st}] {it['publish_at_utc']} | {it['media_type']:<8} | {it['id']} -> {label}")
         return
 
     if not due:
