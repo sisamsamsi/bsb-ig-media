@@ -2,9 +2,9 @@ name: Publish Threads Schedule
 
 on:
   schedule:
-    # 09:00 WIB (02:00 UTC), 13:00 WIB (06:00 UTC), 20:00 WIB (13:00 UTC) + backup +30 menit
-    - cron: "0 2,6,13 * * *"
-    - cron: "30 2,6,13 * * *"
+    # 09:00 WIB (02:00 UTC), 13:00 WIB (06:00 UTC), 18:00 WIB (11:00 UTC) + backup +30 menit
+    - cron: "0 2,6,11 * * *"
+    - cron: "30 2,6,11 * * *"
   workflow_dispatch:
 
 permissions:
