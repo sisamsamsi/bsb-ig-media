@@ -1,0 +1,236 @@
+{
+  "raw_base_url": "https://raw.githubusercontent.com/sisamsamsi/bsb-ig-media/main",
+  "items": [
+    {
+      "id": "th_foto_20261228",
+      "media_type": "IMAGE",
+      "file": "media/threads/foto/2026-12-28-foto-01.jpg",
+      "publish_at_utc": "2026-12-28T01:30:00Z",
+      "text": "iseng bikin foto jalan sore pakai AI kok malah kayak difotoin beneran ya, masih kelihatan editan nggak sih",
+      "self_reply": "jujur paling susah tuh bikin cahaya sorenya kelihatan nggak terlalu rapi",
+      "topic_tag": "Kehidupan Sehari-hari",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_quote_20261228",
+      "media_type": "IMAGE",
+      "file": "media/threads/quote/2026-12-28-quote-01.png",
+      "publish_at_utc": "2026-12-28T06:00:00Z",
+      "text": "bilang 5 menit lagi tidur, ujung-ujungnya tetap melek lewat jam satu",
+      "self_reply": "biasanya nyangkut di scroll video pendek apa malah bengong mikirin besok",
+      "topic_tag": "Overthinking",
+      "is_made_with_ai": false,
+      "auto_delete": true
+    },
+    {
+      "id": "th_video_20261228",
+      "media_type": "VIDEO",
+      "file": "media/threads/video/2026-12-28-video-01.mp4",
+      "publish_at_utc": "2026-12-28T13:00:00Z",
+      "text": "capek ngobrol seharian, malam ini izin off dulu tanpa harus jelasin panjang",
+      "self_reply": "besok dibalas kok, malam ini cas tenaga dulu",
+      "topic_tag": "Introvert",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_foto_20261229",
+      "media_type": "IMAGE",
+      "file": "media/threads/foto/2026-12-29-foto-02.jpg",
+      "publish_at_utc": "2026-12-29T01:30:00Z",
+      "text": "kadang duduk bengong di kafe gini bingung sendiri, mending pesan kopi lagi atau pulang aja ya (ini hasil edit AI ya)",
+      "self_reply": "kalau udah mulai sering liat jam sih biasanya tanda waktunya pulang",
+      "topic_tag": "Kehidupan Sehari-hari",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_quote_20261229",
+      "media_type": "IMAGE",
+      "file": "media/threads/quote/2026-12-29-quote-02.png",
+      "publish_at_utc": "2026-12-29T06:00:00Z",
+      "text": "kadang cuma butuh diam dulu semalam biar besok bisa ramah lagi ke semua orang",
+      "self_reply": "bukan marah, cuma lagi hemat tenaga buat besok",
+      "topic_tag": "Curhat",
+      "is_made_with_ai": false,
+      "auto_delete": true
+    },
+    {
+      "id": "th_video_20261229",
+      "media_type": "VIDEO",
+      "file": "media/threads/video/2026-12-29-video-04.mp4",
+      "publish_at_utc": "2026-12-29T13:00:00Z",
+      "text": "baru gajian udah niat makan enak, eh begitu cek saldo ujungnya balik makan mi lagi",
+      "self_reply": "lewat tanggal muda aja udah kepotong tagihan duluan",
+      "topic_tag": "Kehidupan Sehari-hari",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_foto_20261230",
+      "media_type": "IMAGE",
+      "file": "media/threads/foto/2026-12-30-foto-03.jpg",
+      "publish_at_utc": "2026-12-30T01:30:00Z",
+      "text": "suasana pojokan kafe kayak gini rasanya paling enak buat duduk tenang tanpa banyak suara (eksperimen visual AI)",
+      "self_reply": "kalau ramean sih mending deket jendela biar nggak kerasa sumpek",
+      "topic_tag": "OOTD Hijab",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_quote_20261230",
+      "media_type": "IMAGE",
+      "file": "media/threads/quote/2026-12-30-quote-03.png",
+      "publish_at_utc": "2026-12-30T06:00:00Z",
+      "text": "giliran dijawab oh ya udah malah tambah diam, padahal cuma pengin didengerin bentar",
+      "self_reply": "akhirnya cerita disimpan sendiri lagi deh",
+      "topic_tag": "Curhat",
+      "is_made_with_ai": false,
+      "auto_delete": true
+    },
+    {
+      "id": "th_video_20261230",
+      "media_type": "VIDEO",
+      "file": "media/threads/video/2026-12-30-video-05.mp4",
+      "publish_at_utc": "2026-12-30T13:00:00Z",
+      "text": "dulu disindir langsung ngetik panjang, sekarang baca sekilas terus skip biar nggak pusing",
+      "self_reply": "ternyata hemat energi jauh lebih enak daripada menang debat di chat",
+      "topic_tag": "Curhat",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_foto_20261231",
+      "media_type": "IMAGE",
+      "file": "media/threads/foto/2026-12-31-foto-04.jpg",
+      "publish_at_utc": "2026-12-31T01:30:00Z",
+      "text": "jujur baju polkadot masih masuk nggak sih buat dipakai harian sekarang, atau kelihatan terlalu rame (foto edit AI)",
+      "self_reply": "akhir-akhir ini memang lebih sering balik ke warna polos sih biar aman",
+      "topic_tag": "OOTD Hijab",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_quote_20261231",
+      "media_type": "IMAGE",
+      "file": "media/threads/quote/2026-12-31-quote-04.png",
+      "publish_at_utc": "2026-12-31T06:00:00Z",
+      "text": "di hari terakhir tahun ini baru kerasa, paling capek tuh mikirin hal yang belum tentu kejadian",
+      "self_reply": "besok ganti tahun semoga kepala bisa agak lebih ringan",
+      "topic_tag": "Akhir Tahun",
+      "is_made_with_ai": false,
+      "auto_delete": true
+    },
+    {
+      "id": "th_video_20261231",
+      "media_type": "VIDEO",
+      "file": "media/threads/video/2026-12-31-video-06.mp4",
+      "publish_at_utc": "2026-12-31T13:00:00Z",
+      "text": "ditanya kenapa malah refleks jawab aman kok, padahal aslinya cuma pengin didengerin bentar",
+      "self_reply": "susah juga ya bilang lagi nggak baik-baik aja tanpa bikin suasana jadi kaku",
+      "topic_tag": "Curhat",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_foto_20270101",
+      "media_type": "IMAGE",
+      "file": "media/threads/foto/2027-01-01-foto-05.jpg",
+      "publish_at_utc": "2027-01-01T01:30:00Z",
+      "text": "kebiasaan kacamata ditaruh di atas kepala terus keliling rumah nyariin di mana, ada yang pernah gitu juga (foto AI)",
+      "self_reply": "paling lucu kalau udah sempat suuzon ada yang mindahin",
+      "topic_tag": "Kehidupan Sehari-hari",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_quote_20270101",
+      "media_type": "IMAGE",
+      "file": "media/threads/quote/2027-01-01-quote-05.png",
+      "publish_at_utc": "2027-01-01T06:00:00Z",
+      "text": "dari pagi udah mutusin banyak hal, giliran ditanya mau makan apa rasanya otak langsung kosong",
+      "self_reply": "ujung-ujungnya jawab terserah terus nyesel sendiri pas makanannya datang",
+      "topic_tag": "Kuliner",
+      "is_made_with_ai": false,
+      "auto_delete": true
+    },
+    {
+      "id": "th_video_20270101",
+      "media_type": "VIDEO",
+      "file": "media/threads/video/2027-01-01-video-07.mp4",
+      "publish_at_utc": "2027-01-01T13:00:00Z",
+      "text": "seharian kelihatan bengong doang, padahal di kepala rame banget sampai capek duluan",
+      "self_reply": "awal tahun mulai pelan-pelan aja dulu nggak apa-apa",
+      "topic_tag": "Overthinking",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_foto_20270102",
+      "media_type": "IMAGE",
+      "file": "media/threads/foto/2027-01-02-foto-06.jpeg",
+      "publish_at_utc": "2027-01-02T01:30:00Z",
+      "text": "eksperimen foto duduk di kereta sore pakai AI, kalau sekilas lewat menurut kalian udah natural belum",
+      "self_reply": "biasanya cahaya jendela kereta sore paling enak buat foto candid",
+      "topic_tag": "Kehidupan Sehari-hari",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_quote_20270102",
+      "media_type": "IMAGE",
+      "file": "media/threads/quote/2027-01-02-quote-06.png",
+      "publish_at_utc": "2027-01-02T06:00:00Z",
+      "text": "makin ke sini makin sadar, diam itu bukan kalah, cuma lagi hemat energi aja",
+      "self_reply": "nggak semua obrolan harus dimenangin hari ini",
+      "topic_tag": "Introvert",
+      "is_made_with_ai": false,
+      "auto_delete": true
+    },
+    {
+      "id": "th_video_20270102",
+      "media_type": "VIDEO",
+      "file": "media/threads/video/2027-01-02-video-08.mp4",
+      "publish_at_utc": "2027-01-02T13:00:00Z",
+      "text": "jam sepuluh niatnya buka HP lima menit, eh tahu-tahu udah lewat jam satu pagi",
+      "self_reply": "yang paling bahaya tuh kalimat satu video lagi deh",
+      "topic_tag": "Overthinking",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_foto_20270103",
+      "media_type": "IMAGE",
+      "file": "media/threads/foto/2027-01-03-foto-07.jpeg",
+      "publish_at_utc": "2027-01-03T01:30:00Z",
+      "text": "coba bikin suasana pagi mendung di dermaga laut pakai AI, cahayanya udah kerasa pas atau masih agak aneh",
+      "self_reply": "vibe langit mendung gini malah paling enak buat jalan tanpa buru-buru",
+      "topic_tag": "Liburan",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_quote_20270103",
+      "media_type": "IMAGE",
+      "file": "media/threads/quote/2027-01-03-quote-07.png",
+      "publish_at_utc": "2027-01-03T06:00:00Z",
+      "text": "nggak butuh liburan jauh, dikasih satu pagi bebas tanpa alarm aja udah mewah banget",
+      "self_reply": "bangun sendiri tanpa dibangunin notifikasi tuh rasanya beda",
+      "topic_tag": "Liburan",
+      "is_made_with_ai": false,
+      "auto_delete": true
+    },
+    {
+      "id": "th_video_20270103",
+      "media_type": "VIDEO",
+      "file": "media/threads/video/2027-01-03-video-09.mp4",
+      "publish_at_utc": "2027-01-03T13:00:00Z",
+      "text": "tas udah rapi dan alarm udah aktif, tapi hati belum rela liburnya selesai buat besok Senin",
+      "self_reply": "bahkan Minggu sore tuh udah mulai kerasa kayak Senin",
+      "topic_tag": "Curhat",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    }
+  ]
+}

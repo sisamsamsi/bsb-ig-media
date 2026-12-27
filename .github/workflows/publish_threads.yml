@@ -1,0 +1,47 @@
+name: Publish Threads Schedule
+
+on:
+  schedule:
+    # 08:30 WIB (01:30 UTC), 13:00 WIB (06:00 UTC), 20:00 WIB (13:00 UTC) + backup +30 menit
+    - cron: "30 1 * * *"
+    - cron: "0 2 * * *"
+    - cron: "0 6 * * *"
+    - cron: "30 6 * * *"
+    - cron: "0 13 * * *"
+    - cron: "30 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish_threads:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Publish due Threads posts
+        env:
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: python publish_threads.py
+
+      - name: Commit updated threads_state.json and remove published media
+        run: |
+          git config user.name "bsb-threads-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A threads_state.json media/threads
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update Threads state and remove published media"
+            git pull --rebase origin main
+            git push
+          fi
