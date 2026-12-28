@@ -35,13 +35,7 @@
       "auto_delete": true
     },
     {
-      "id": "th_foto_20261229",
-      "media_type": "IMAGE",
-      "file": "media/threads/foto/2026-12-29-foto-02.jpg",
-      "publish_at_utc": "2026-12-29T02:00:00Z",
-      "text": "kadang duduk bengong di kafe gini bingung sendiri, mending pesan kopi lagi atau pulang aja ya (ini hasil edit AI ya)",
-      "self_reply": "kalau udah mulai sering liat jam sih biasanya tanda waktunya pulang",
-      "topic_tag": "Kehidupan Sehari-hari",
+      "topic_tag": "OOTD Hijab",
       "is_made_with_ai": true,
       "auto_delete": true
     },
@@ -52,7 +46,7 @@
       "publish_at_utc": "2026-12-29T06:00:00Z",
       "text": "kadang cuma butuh diam dulu semalam biar besok bisa ramah lagi ke semua orang",
       "self_reply": "bukan marah, cuma lagi hemat tenaga buat besok",
-      "topic_tag": "Curhat",
+      "topic_tag": "Motivasi Diri",
       "is_made_with_ai": false,
       "auto_delete": true
     },
@@ -63,7 +57,7 @@
       "publish_at_utc": "2026-12-29T11:00:00Z",
       "text": "baru gajian udah niat makan enak, eh begitu cek saldo ujungnya balik makan mi lagi",
       "self_reply": "lewat tanggal muda aja udah kepotong tagihan duluan",
-      "topic_tag": "Kehidupan Sehari-hari",
+      "topic_tag": "AI Threads",
       "is_made_with_ai": true,
       "auto_delete": true
     },
@@ -85,7 +79,7 @@
       "publish_at_utc": "2026-12-30T06:00:00Z",
       "text": "giliran dijawab oh ya udah malah tambah diam, padahal cuma pengin didengerin bentar",
       "self_reply": "akhirnya cerita disimpan sendiri lagi deh",
-      "topic_tag": "Curhat",
+      "topic_tag": "Motivasi Diri",
       "is_made_with_ai": false,
       "auto_delete": true
     },
@@ -96,7 +90,7 @@
       "publish_at_utc": "2026-12-30T11:00:00Z",
       "text": "dulu disindir langsung ngetik panjang, sekarang baca sekilas terus skip biar nggak pusing",
       "self_reply": "ternyata hemat energi jauh lebih enak daripada menang debat di chat",
-      "topic_tag": "Curhat",
+      "topic_tag": "AI Threads",
       "is_made_with_ai": true,
       "auto_delete": true
     },
@@ -107,7 +101,7 @@
       "publish_at_utc": "2026-12-31T02:00:00Z",
       "text": "jujur baju polkadot masih masuk nggak sih buat dipakai harian sekarang, atau kelihatan terlalu rame (foto edit AI)",
       "self_reply": "akhir-akhir ini memang lebih sering balik ke warna polos sih biar aman",
-      "topic_tag": "OOTD Hijab",
+      "topic_tag": "Hijab Style",
       "is_made_with_ai": true,
       "auto_delete": true
     },
@@ -118,7 +112,7 @@
       "publish_at_utc": "2026-12-31T06:00:00Z",
       "text": "di hari terakhir tahun ini baru kerasa, paling capek tuh mikirin hal yang belum tentu kejadian",
       "self_reply": "besok ganti tahun semoga kepala bisa agak lebih ringan",
-      "topic_tag": "Akhir Tahun",
+      "topic_tag": "Refleksi Diri",
       "is_made_with_ai": false,
       "auto_delete": true
     },
@@ -129,7 +123,7 @@
       "publish_at_utc": "2026-12-31T11:00:00Z",
       "text": "ditanya kenapa malah refleks jawab aman kok, padahal aslinya cuma pengin didengerin bentar",
       "self_reply": "susah juga ya bilang lagi nggak baik-baik aja tanpa bikin suasana jadi kaku",
-      "topic_tag": "Curhat",
+      "topic_tag": "AI Threads",
       "is_made_with_ai": true,
       "auto_delete": true
     },
@@ -140,7 +134,7 @@
       "publish_at_utc": "2027-01-01T02:00:00Z",
       "text": "kebiasaan kacamata ditaruh di atas kepala terus keliling rumah nyariin di mana, ada yang pernah gitu juga (foto AI)",
       "self_reply": "paling lucu kalau udah sempat suuzon ada yang mindahin",
-      "topic_tag": "Kehidupan Sehari-hari",
+      "topic_tag": "Hijab Style",
       "is_made_with_ai": true,
       "auto_delete": true
     },
@@ -151,7 +145,7 @@
       "publish_at_utc": "2027-01-01T06:00:00Z",
       "text": "dari pagi udah mutusin banyak hal, giliran ditanya mau makan apa rasanya otak langsung kosong",
       "self_reply": "ujung-ujungnya jawab terserah terus nyesel sendiri pas makanannya datang",
-      "topic_tag": "Kuliner",
+      "topic_tag": "Motivasi Diri",
       "is_made_with_ai": false,
       "auto_delete": true
     },
@@ -162,7 +156,7 @@
       "publish_at_utc": "2027-01-01T11:00:00Z",
       "text": "seharian kelihatan bengong doang, padahal di kepala rame banget sampai capek duluan",
       "self_reply": "awal tahun mulai pelan-pelan aja dulu nggak apa-apa",
-      "topic_tag": "Overthinking",
+      "topic_tag": "AI Threads",
       "is_made_with_ai": true,
       "auto_delete": true
     },
@@ -173,7 +167,7 @@
       "publish_at_utc": "2027-01-02T02:00:00Z",
       "text": "eksperimen foto duduk di kereta sore pakai AI, kalau sekilas lewat menurut kalian udah natural belum",
       "self_reply": "biasanya cahaya jendela kereta sore paling enak buat foto candid",
-      "topic_tag": "Kehidupan Sehari-hari",
+      "topic_tag": "Fashion Threads",
       "is_made_with_ai": true,
       "auto_delete": true
     },
@@ -184,7 +178,7 @@
       "publish_at_utc": "2027-01-02T06:00:00Z",
       "text": "makin ke sini makin sadar, diam itu bukan kalah, cuma lagi hemat energi aja",
       "self_reply": "nggak semua obrolan harus dimenangin hari ini",
-      "topic_tag": "Introvert",
+      "topic_tag": "Pengembangan Diri",
       "is_made_with_ai": false,
       "auto_delete": true
     },
@@ -195,7 +189,7 @@
       "publish_at_utc": "2027-01-02T11:00:00Z",
       "text": "jam sepuluh niatnya buka HP lima menit, eh tahu-tahu udah lewat jam satu pagi",
       "self_reply": "yang paling bahaya tuh kalimat satu video lagi deh",
-      "topic_tag": "Overthinking",
+      "topic_tag": "AI Threads",
       "is_made_with_ai": true,
       "auto_delete": true
     },
@@ -206,7 +200,7 @@
       "publish_at_utc": "2027-01-03T02:00:00Z",
       "text": "coba bikin suasana pagi mendung di dermaga laut pakai AI, cahayanya udah kerasa pas atau masih agak aneh",
       "self_reply": "vibe langit mendung gini malah paling enak buat jalan tanpa buru-buru",
-      "topic_tag": "Liburan",
+      "topic_tag": "OOTD Hijab",
       "is_made_with_ai": true,
       "auto_delete": true
     },
@@ -217,7 +211,7 @@
       "publish_at_utc": "2027-01-03T06:00:00Z",
       "text": "nggak butuh liburan jauh, dikasih satu pagi bebas tanpa alarm aja udah mewah banget",
       "self_reply": "bangun sendiri tanpa dibangunin notifikasi tuh rasanya beda",
-      "topic_tag": "Liburan",
+      "topic_tag": "Motivasi Hidup",
       "is_made_with_ai": false,
       "auto_delete": true
     },
@@ -228,7 +222,7 @@
       "publish_at_utc": "2027-01-03T11:00:00Z",
       "text": "tas udah rapi dan alarm udah aktif, tapi hati belum rela liburnya selesai buat besok Senin",
       "self_reply": "bahkan Minggu sore tuh udah mulai kerasa kayak Senin",
-      "topic_tag": "Curhat",
+      "topic_tag": "AI Threads",
       "is_made_with_ai": true,
       "auto_delete": true
     }
