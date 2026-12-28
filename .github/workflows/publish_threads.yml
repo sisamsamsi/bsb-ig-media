@@ -2,13 +2,17 @@ name: Publish Threads Schedule
 
 on:
   schedule:
-    # 09:00 WIB (02:00 UTC), 13:00 WIB (06:00 UTC), 18:00 WIB (11:00 UTC) + backup +30 menit
-    - cron: "0 2,6,11 * * *"
-    - cron: "30 2,6,11 * * *"
+    # 09:02, 13:02, 18:02 WIB + backup +21 menit (geser dari puncak :00/:30 dan bentrok IG 11:00/11:30 UTC)
+    - cron: "2 2,6,11 * * *"
+    - cron: "23 2,6,11 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: publish-threads
+  cancel-in-progress: false
 
 jobs:
   publish_threads:

@@ -1,4 +1,5 @@
 ig_config.json
+threads_config.json
 *.token
 .env
 __pycache__/
