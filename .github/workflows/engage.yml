@@ -2,12 +2,12 @@ name: Instagram & Threads Engagement
 
 on:
   schedule:
-    # 14:15 WIB (07:15 UTC) dan 21:15 WIB (14:15 UTC)
+    # 14:15 WIB (07:15 UTC) dan 21:15 WIB (14:15 UTC) — mode pantau inbox & laporan insights (tanpa auto-reply)
     - cron: "15 7,14 * * *"
   workflow_dispatch:
     inputs:
-      dry_run:
-        description: "Simulasi saja tanpa kirim balasan"
+      send_replies:
+        description: "Aktifkan auto-reply & hide spam (default: false / pantau saja)"
         type: boolean
         default: false
 
@@ -33,18 +33,18 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
-      - name: Run engagement check, auto-reply & insights report
+      - name: Run engagement monitor & insights report
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
         run: |
-          DRY_FLAG=""
-          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
-            DRY_FLAG="--dry-run"
+          if [ "${{ github.event.inputs.send_replies }}" = "true" ]; then
+            python engage.py --auto-reply --hide-spam --max-replies 10 --insights --write-report ENGAGEMENT_REPORT.md
+          else
+            python engage.py --inbox --insights --write-report ENGAGEMENT_REPORT.md
           fi
-          python engage.py --auto-reply --hide-spam --max-replies 10 $DRY_FLAG --insights --write-report ENGAGEMENT_REPORT.md
           if [ -f ENGAGEMENT_REPORT.md ]; then
             cat ENGAGEMENT_REPORT.md >> "$GITHUB_STEP_SUMMARY"
           fi
