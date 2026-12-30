@@ -1,0 +1,61 @@
+name: Instagram & Threads Engagement
+
+on:
+  schedule:
+    # 14:15 WIB (07:15 UTC) dan 21:15 WIB (14:15 UTC)
+    - cron: "15 7,14 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Simulasi saja tanpa kirim balasan"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bsb-engage
+  cancel-in-progress: false
+
+jobs:
+  engage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run engagement check, auto-reply & insights report
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: |
+          DRY_FLAG=""
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            DRY_FLAG="--dry-run"
+          fi
+          python engage.py --auto-reply --hide-spam --max-replies 10 $DRY_FLAG --insights --write-report ENGAGEMENT_REPORT.md
+          if [ -f ENGAGEMENT_REPORT.md ]; then
+            cat ENGAGEMENT_REPORT.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Commit updated engage_state.json and report
+        run: |
+          git config user.name "bsb-ig-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A engage_state.json ENGAGEMENT_REPORT.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update engagement state and insights report"
+            git pull --rebase origin main
+            git push
+          fi
