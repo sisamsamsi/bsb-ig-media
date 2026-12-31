@@ -129,5 +129,16 @@
     "story_file": "media/stories/img_20261231.jpg",
     "story_cleaned": true,
     "story_published_at_utc": "2026-12-31T05:07:57Z"
+  },
+  "reel_20261231": {
+    "media_id": "18136618852772147",
+    "media_type": "REELS",
+    "permalink": "https://www.instagram.com/reel/DhnFSukt2gg/",
+    "starter_comment_id": "18141759688648913",
+    "published_at_utc": "2026-12-31T11:07:56Z",
+    "story_media_id": "18186234331446880",
+    "story_file": "media/reels/2026-12-31-target-tahun-ini.mp4",
+    "story_cleaned": false,
+    "story_published_at_utc": "2026-12-31T11:08:36Z"
   }
 }
