@@ -231,6 +231,138 @@
       "topic_tag": "Pekerja",
       "is_made_with_ai": true,
       "auto_delete": true
+    },
+    {
+      "id": "th_foto_20270104",
+      "media_type": "IMAGE",
+      "file": "media/threads/foto/2027-01-04-foto-08.jpeg",
+      "publish_at_utc": "2027-01-04T02:00:00Z",
+      "text": "kadang niatnya cuma ngecek kerudung sebelum keluar, ujung-ujungnya malah nyempatin mirror selfie dulu bentar",
+      "self_reply": "yang paling sering bikin ngulang tuh posisi hp malah nutupin setengah muka",
+      "topic_tag": "Threads Cewek",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_quote_20270104",
+      "media_type": "IMAGE",
+      "file": "media/threads/quote/2027-01-04-quote-08.png",
+      "publish_at_utc": "2027-01-04T06:00:00Z",
+      "text": "baru juga gajian pagi, sorenya udah kepotong cicilan sama tagihan sampai saldo tinggal kenangan",
+      "self_reply": "pos pengeluaran mana yang paling cepat bikin rekening langsung tipis di awal bulan",
+      "topic_tag": "Pekerja",
+      "is_made_with_ai": false,
+      "auto_delete": true
+    },
+    {
+      "id": "th_video_20270104",
+      "media_type": "VIDEO",
+      "file": "media/threads/video/2027-01-04-video-10.mp4",
+      "publish_at_utc": "2027-01-04T11:00:00Z",
+      "text": "jawab terserah bukan berarti nggak peduli, cuma dari pagi kepala udah terlalu banyak mutusin hal sendirian",
+      "self_reply": "biasanya paling sering refleks jawab terserah pas ditanya mau makan apa",
+      "topic_tag": "Milenial",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_foto_20270105",
+      "media_type": "IMAGE",
+      "file": "media/threads/foto/2027-01-05-foto-09.jpeg",
+      "publish_at_utc": "2027-01-05T02:00:00Z",
+      "text": "ada nggak sih yang kacamatanya miring dari pagi tapi baru sadar pas nggak sengaja buka kamera depan",
+      "self_reply": "padahal udah sempat ketemu dan ngobrol sama banyak orang tapi nggak ada yang ngasih tahu",
+      "topic_tag": "Milenial",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_quote_20270105",
+      "media_type": "IMAGE",
+      "file": "media/threads/quote/2027-01-05-quote-09.png",
+      "publish_at_utc": "2027-01-05T06:00:00Z",
+      "text": "sering jadi orang pertama yang bantu orang lain, tapi paling susah kalau giliran diri sendiri yang harus minta tolong",
+      "self_reply": "kadang udah ngetik pesan mau minta bantuan, ujungnya malah dihapus lagi karena nggak enak",
+      "topic_tag": "Ibu Rumah Tangga",
+      "is_made_with_ai": false,
+      "auto_delete": true
+    },
+    {
+      "id": "th_video_20270105",
+      "media_type": "VIDEO",
+      "file": "media/threads/video/2027-01-05-video-11.mp4",
+      "publish_at_utc": "2027-01-05T11:00:00Z",
+      "text": "urusan orang lain dikerjain gercep banget, giliran bekal makan siang sendiri udah jam dua masih utuh di samping laptop",
+      "self_reply": "bilangnya nanggung tinggal dikit lagi, tahu-tahu udah masuk sore aja",
+      "topic_tag": "Pekerja",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_foto_20270106",
+      "media_type": "IMAGE",
+      "file": "media/threads/foto/2027-01-06-foto-10.jpeg",
+      "publish_at_utc": "2027-01-06T02:00:00Z",
+      "text": "tiap difoto posenya selalu aja balik ke dua jari lagi, kasih ide pose simpel dong biar nggak kelihatan kaku",
+      "self_reply": "kalau disuruh gaya bebas malah bingung dua tangannya mau ditaruh di mana",
+      "topic_tag": "Gen Z",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_quote_20270106",
+      "media_type": "IMAGE",
+      "file": "media/threads/quote/2027-01-06-quote-10.png",
+      "publish_at_utc": "2027-01-06T06:00:00Z",
+      "text": "nggak perlu buru-buru ikut kecepatan orang lain, yang penting hari ini kamu masih jalan dengan ritmemu sendiri",
+      "self_reply": "pelan sedikit juga nggak apa-apa asal nggak berhenti merawat diri",
+      "topic_tag": "Milenial",
+      "is_made_with_ai": false,
+      "auto_delete": true
+    },
+    {
+      "id": "th_video_20270106",
+      "media_type": "VIDEO",
+      "file": "media/threads/video/2027-01-06-video-12.mp4",
+      "publish_at_utc": "2027-01-06T11:00:00Z",
+      "text": "sumpah balasan chat udah diketik dari siang, cuma gara-gara ada telepon masuk malah lupa pencet kirim sampai besok",
+      "self_reply": "paling sering baru sadar pas mau nge-chat lagi eh ternyata drafnya masih nongkrong di kotak ketik",
+      "topic_tag": "Gen Z",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_foto_20270107",
+      "media_type": "IMAGE",
+      "file": "media/threads/foto/2027-01-07-foto-11.jpeg",
+      "publish_at_utc": "2027-01-07T02:00:00Z",
+      "text": "niat ke mal cari angin sebentar, ujung-ujungnya malah muter-muter nyari meja kosong di foodcourt pas lagi rame",
+      "self_reply": "apalagi kalau udah pegang nampan makanan terus tempat duduknya penuh semua",
+      "topic_tag": "Threads Cewek",
+      "is_made_with_ai": true,
+      "auto_delete": true
+    },
+    {
+      "id": "th_quote_20270107",
+      "media_type": "IMAGE",
+      "file": "media/threads/quote/2027-01-07-quote-12.png",
+      "publish_at_utc": "2027-01-07T06:00:00Z",
+      "text": "udah dibaca dari siang dan udah diketik balasannya, eh lupa pencet kirim sampai baru sadar besok paginya",
+      "self_reply": "nggak niat cuek kok, beneran ke-distract kerjaan lain aja",
+      "topic_tag": "Pekerja",
+      "is_made_with_ai": false,
+      "auto_delete": true
+    },
+    {
+      "id": "th_video_20270107",
+      "media_type": "VIDEO",
+      "file": "media/threads/video/2027-01-07-video-13.mp4",
+      "publish_at_utc": "2027-01-07T11:00:00Z",
+      "text": "niat tidur jam sembilan malam, eh malah lanjut baca ulasan sama bandingin ongkir di keranjang sampai tengah malam",
+      "self_reply": "ujung-ujungnya barangnya nggak jadi di-checkout juga, cuma dapat ngantuk besok pagi",
+      "topic_tag": "Ibu Rumah Tangga",
+      "is_made_with_ai": true,
+      "auto_delete": true
     }
   ]
 }
