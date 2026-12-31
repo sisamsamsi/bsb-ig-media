@@ -118,5 +118,16 @@
     "story_file": "media/reels/2026-12-30-capek-mikir.mp4",
     "story_cleaned": false,
     "story_published_at_utc": "2026-12-30T11:09:33Z"
+  },
+  "img_20261231": {
+    "media_id": "18129606592938238",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/DhmcG0ekyhn/",
+    "starter_comment_id": "17979983118191510",
+    "published_at_utc": "2026-12-31T05:07:41Z",
+    "story_media_id": "18024897170955993",
+    "story_file": "media/stories/img_20261231.jpg",
+    "story_cleaned": true,
+    "story_published_at_utc": "2026-12-31T05:07:57Z"
   }
 }
