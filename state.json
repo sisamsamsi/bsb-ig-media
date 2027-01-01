@@ -140,5 +140,16 @@
     "story_file": "media/reels/2026-12-31-target-tahun-ini.mp4",
     "story_cleaned": false,
     "story_published_at_utc": "2026-12-31T11:08:36Z"
+  },
+  "img_20270101": {
+    "media_id": "18045764846893618",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/DhpA-mkjzj1/",
+    "starter_comment_id": "18454298542134534",
+    "published_at_utc": "2027-01-01T05:08:18Z",
+    "story_media_id": "17911485471611924",
+    "story_file": "media/stories/img_20270101.jpg",
+    "story_cleaned": true,
+    "story_published_at_utc": "2027-01-01T05:08:31Z"
   }
 }
