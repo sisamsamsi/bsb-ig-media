@@ -162,5 +162,16 @@
     "story_file": "media/reels/2027-01-01-awal-tahun.mp4",
     "story_cleaned": false,
     "story_published_at_utc": "2027-01-01T11:08:58Z"
+  },
+  "img_20270102": {
+    "media_id": "18000610199844565",
+    "media_type": "IMAGE",
+    "permalink": "https://www.instagram.com/p/DhrltOekxHy/",
+    "starter_comment_id": "18152400058578128",
+    "published_at_utc": "2027-01-02T05:07:50Z",
+    "story_media_id": "18203916700400677",
+    "story_file": "media/stories/img_20270102.jpg",
+    "story_cleaned": true,
+    "story_published_at_utc": "2027-01-02T05:08:05Z"
   }
 }
