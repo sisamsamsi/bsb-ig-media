@@ -173,5 +173,16 @@
     "story_file": "media/stories/img_20270102.jpg",
     "story_cleaned": true,
     "story_published_at_utc": "2027-01-02T05:08:05Z"
+  },
+  "reel_20270102": {
+    "media_id": "17975905937963412",
+    "media_type": "REELS",
+    "permalink": "https://www.instagram.com/reel/DhsO0vIhUo6/",
+    "starter_comment_id": "18083318696777387",
+    "published_at_utc": "2027-01-02T11:07:24Z",
+    "story_media_id": "17925124602464539",
+    "story_file": "media/reels/2027-01-02-begadang-scroll.mp4",
+    "story_cleaned": false,
+    "story_published_at_utc": "2027-01-02T11:08:08Z"
   }
 }
